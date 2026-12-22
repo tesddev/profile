@@ -132,6 +132,27 @@ export const portfolioData = {
       tags: ["Flutter", "Dart"]
     },
     {
+      title: "Microsoft Office Roadmap",
+      category: "Web Apps",
+      description: "A free, step-by-step interactive 8-week roadmap for beginners to learn typing, Word, Excel, PowerPoint, and workplace tools.",
+      link: "https://microsoft-office-roadmap.vercel.app/",
+      tags: ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      title: "Product Management Roadmap",
+      category: "Web Apps",
+      description: "An interactive 8-stage, 24-brief product management learning track with real-world scenarios, deliverables, and progress tracking.",
+      link: "https://product-management-roadmap.vercel.app/",
+      tags: ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      title: "Hangout Hub",
+      category: "Web Apps",
+      description: "Real-time outdoor party games web app for 2–30+ players featuring room codes, crowd questions, word games, and 1v1 challenges.",
+      link: "https://the-hangout-hub.vercel.app/",
+      tags: ["Web", "Real-Time", "Multiplayer"]
+    },
+    {
       title: "Other GitHub Projects",
       category: "Others / GitHub",
       description: "Various experimental and utility projects hosted on GitHub.",
